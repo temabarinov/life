@@ -1,0 +1,10 @@
+^C:\USERS\USER\DESKTOP\LIFE\BUILD\CMAKEFILES\F685F23D625A0C4CBBBD191594A2FA58\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/User/Desktop/life -BC:/Users/User/Desktop/life/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/User/Desktop/life/build/life.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
